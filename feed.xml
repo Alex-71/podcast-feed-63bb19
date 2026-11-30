@@ -10,18 +10,7 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://alex-71.github.io/podcast-feed-63bb19/portada.png" />
     <itunes:category text="Technology" />
-    <lastBuildDate>Sun, 29 Nov 2026 10:00:00 +0000</lastBuildDate>
-    <item>
-      <title>20261030 · Boletín diario: viernes 30 de octubre</title>
-      <description>Boletín: viernes 30 de octubre.</description>
-      <enclosure url="https://alex-71.github.io/podcast-feed-63bb19/d20261030.m4a" length="3969054" type="audio/x-m4a" />
-      <guid isPermaLink="false">boletin-diario-d20261030</guid>
-      <pubDate>Fri, 30 Oct 2026 10:00:00 +0000</pubDate>
-      <itunes:duration>00:03:10</itunes:duration>
-      <itunes:episode>20261030</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
+    <lastBuildDate>Mon, 30 Nov 2026 10:00:00 +0000</lastBuildDate>
     <item>
       <title>20261031 · Boletín diario: sábado 31 de octubre</title>
       <description>Boletín: sábado 31 de octubre.</description>
@@ -338,6 +327,17 @@
       <pubDate>Sun, 29 Nov 2026 10:00:00 +0000</pubDate>
       <itunes:duration>00:04:24</itunes:duration>
       <itunes:episode>20261129</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>20261130 · Boletín diario: lunes 30 de noviembre</title>
+      <description>Boletín: lunes 30 de noviembre.</description>
+      <enclosure url="https://alex-71.github.io/podcast-feed-63bb19/d20261130.m4a" length="4326531" type="audio/x-m4a" />
+      <guid isPermaLink="false">boletin-diario-d20261130</guid>
+      <pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
+      <itunes:duration>00:03:28</itunes:duration>
+      <itunes:episode>20261130</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
