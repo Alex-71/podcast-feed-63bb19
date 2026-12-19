@@ -10,13 +10,13 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://alex-71.github.io/podcast-feed-63bb19/claude-updated/portada.png" />
     <itunes:category text="Technology" />
-    <lastBuildDate>Tue, 24 Nov 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 12:15:00 +0000</lastBuildDate>
     <item>
       <title>01 · Claude Updated: comando design, estilo Concise y auto-continue</title>
       <description>Edición del 21 de agosto de 2026: comando design, estilo Concise y auto-continue.</description>
       <enclosure url="https://alex-71.github.io/podcast-feed-63bb19/claude-updated/cap01.m4a" length="5707988" type="audio/x-m4a" />
       <guid isPermaLink="false">claude-updated-cap01</guid>
-      <pubDate>Fri, 21 Aug 2026 12:00:00 +0000</pubDate>
+      <pubDate>Fri, 21 Aug 2026 12:01:00 +0000</pubDate>
       <itunes:duration>00:04:35</itunes:duration>
       <itunes:episode>1</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
@@ -27,7 +27,7 @@
       <description>Edición del 29 de agosto de 2026: resume en escritorio y sesiones desde el teléfono.</description>
       <enclosure url="https://alex-71.github.io/podcast-feed-63bb19/claude-updated/cap02.m4a" length="5189453" type="audio/x-m4a" />
       <guid isPermaLink="false">claude-updated-cap02</guid>
-      <pubDate>Sat, 29 Aug 2026 12:00:00 +0000</pubDate>
+      <pubDate>Sat, 29 Aug 2026 12:02:00 +0000</pubDate>
       <itunes:duration>00:04:09</itunes:duration>
       <itunes:episode>2</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
@@ -38,7 +38,7 @@
       <description>Edición del 12 de septiembre de 2026: Fable 5.1 y el panel diff en vivo.</description>
       <enclosure url="https://alex-71.github.io/podcast-feed-63bb19/claude-updated/cap03.m4a" length="5992203" type="audio/x-m4a" />
       <guid isPermaLink="false">claude-updated-cap03</guid>
-      <pubDate>Sat, 12 Sep 2026 12:00:00 +0000</pubDate>
+      <pubDate>Sat, 12 Sep 2026 12:03:00 +0000</pubDate>
       <itunes:duration>00:04:49</itunes:duration>
       <itunes:episode>3</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
@@ -49,7 +49,7 @@
       <description>Edición del 18 de septiembre de 2026: Projects, Design, Slides y Docs en Claude Code.</description>
       <enclosure url="https://alex-71.github.io/podcast-feed-63bb19/claude-updated/cap04.m4a" length="5713144" type="audio/x-m4a" />
       <guid isPermaLink="false">claude-updated-cap04</guid>
-      <pubDate>Fri, 18 Sep 2026 12:00:00 +0000</pubDate>
+      <pubDate>Fri, 18 Sep 2026 12:04:00 +0000</pubDate>
       <itunes:duration>00:04:35</itunes:duration>
       <itunes:episode>4</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
@@ -60,7 +60,7 @@
       <description>Edición del 3 de octubre de 2026: mods, margen de cierre y Opus 5.5.</description>
       <enclosure url="https://alex-71.github.io/podcast-feed-63bb19/claude-updated/cap05.m4a" length="5702795" type="audio/x-m4a" />
       <guid isPermaLink="false">claude-updated-cap05</guid>
-      <pubDate>Sat, 03 Oct 2026 12:00:00 +0000</pubDate>
+      <pubDate>Sat, 03 Oct 2026 12:05:00 +0000</pubDate>
       <itunes:duration>00:04:35</itunes:duration>
       <itunes:episode>5</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
@@ -71,7 +71,7 @@
       <description>Edición del 17 de octubre de 2026: sesiones anidadas y app de escritorio renovada.</description>
       <enclosure url="https://alex-71.github.io/podcast-feed-63bb19/claude-updated/cap06.m4a" length="5785926" type="audio/x-m4a" />
       <guid isPermaLink="false">claude-updated-cap06</guid>
-      <pubDate>Sat, 17 Oct 2026 12:00:00 +0000</pubDate>
+      <pubDate>Sat, 17 Oct 2026 12:06:00 +0000</pubDate>
       <itunes:duration>00:04:39</itunes:duration>
       <itunes:episode>6</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
@@ -82,7 +82,7 @@
       <description>Edición del 10 de noviembre de 2026: Fable 5.2 y la nube que se configura sola.</description>
       <enclosure url="https://alex-71.github.io/podcast-feed-63bb19/claude-updated/cap07.m4a" length="5559833" type="audio/x-m4a" />
       <guid isPermaLink="false">claude-updated-cap07</guid>
-      <pubDate>Tue, 10 Nov 2026 12:00:00 +0000</pubDate>
+      <pubDate>Tue, 10 Nov 2026 12:07:00 +0000</pubDate>
       <itunes:duration>00:04:28</itunes:duration>
       <itunes:episode>7</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
@@ -93,9 +93,86 @@
       <description>Edición del 24 de noviembre de 2026: barra ship, temas con mods y Code Mode.</description>
       <enclosure url="https://alex-71.github.io/podcast-feed-63bb19/claude-updated/cap08.m4a" length="6121420" type="audio/x-m4a" />
       <guid isPermaLink="false">claude-updated-cap08</guid>
-      <pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
+      <pubDate>Tue, 24 Nov 2026 12:08:00 +0000</pubDate>
       <itunes:duration>00:04:55</itunes:duration>
       <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>09 · Especial 1 de 7: de escribir prompts a preparar el entorno</title>
+      <description>Edición del 16 de diciembre de 2026: 09 · Especial 1 de 7: de escribir prompts a preparar el entorno.</description>
+      <enclosure url="https://alex-71.github.io/podcast-feed-63bb19/claude-updated/cap09.m4a" length="7431537" type="audio/x-m4a" />
+      <guid isPermaLink="false">claude-updated-cap09</guid>
+      <pubDate>Wed, 16 Dec 2026 12:09:00 +0000</pubDate>
+      <itunes:duration>00:06:00</itunes:duration>
+      <itunes:episode>9</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>10 · Especial 2 de 7: auto mode, el segundo modelo que aprueba</title>
+      <description>Edición del 16 de diciembre de 2026: 10 · Especial 2 de 7: auto mode, el segundo modelo que aprueba.</description>
+      <enclosure url="https://alex-71.github.io/podcast-feed-63bb19/claude-updated/cap10.m4a" length="7183890" type="audio/x-m4a" />
+      <guid isPermaLink="false">claude-updated-cap10</guid>
+      <pubDate>Wed, 16 Dec 2026 12:10:00 +0000</pubDate>
+      <itunes:duration>00:05:48</itunes:duration>
+      <itunes:episode>10</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>11 · Especial 3 de 7: reglas de bloqueo y sandbox</title>
+      <description>Edición del 16 de diciembre de 2026: 11 · Especial 3 de 7: reglas de bloqueo y sandbox.</description>
+      <enclosure url="https://alex-71.github.io/podcast-feed-63bb19/claude-updated/cap11.m4a" length="7187765" type="audio/x-m4a" />
+      <guid isPermaLink="false">claude-updated-cap11</guid>
+      <pubDate>Wed, 16 Dec 2026 12:11:00 +0000</pubDate>
+      <itunes:duration>00:05:48</itunes:duration>
+      <itunes:episode>11</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>12 · Especial 4 de 7: sesiones largas en la nube</title>
+      <description>Edición del 16 de diciembre de 2026: 12 · Especial 4 de 7: sesiones largas en la nube.</description>
+      <enclosure url="https://alex-71.github.io/podcast-feed-63bb19/claude-updated/cap12.m4a" length="7334594" type="audio/x-m4a" />
+      <guid isPermaLink="false">claude-updated-cap12</guid>
+      <pubDate>Wed, 16 Dec 2026 12:12:00 +0000</pubDate>
+      <itunes:duration>00:05:56</itunes:duration>
+      <itunes:episode>12</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>13 · Especial 5 de 7: pruebas primero y un hook que no deja parar</title>
+      <description>Edición del 16 de diciembre de 2026: 13 · Especial 5 de 7: pruebas primero y un hook que no deja parar.</description>
+      <enclosure url="https://alex-71.github.io/podcast-feed-63bb19/claude-updated/cap13.m4a" length="7052540" type="audio/x-m4a" />
+      <guid isPermaLink="false">claude-updated-cap13</guid>
+      <pubDate>Wed, 16 Dec 2026 12:13:00 +0000</pubDate>
+      <itunes:duration>00:05:42</itunes:duration>
+      <itunes:episode>13</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>14 · Especial 6 de 7: CI, revisión y quién aprueba qué</title>
+      <description>Edición del 16 de diciembre de 2026: 14 · Especial 6 de 7: CI, revisión y quién aprueba qué.</description>
+      <enclosure url="https://alex-71.github.io/podcast-feed-63bb19/claude-updated/cap14.m4a" length="7409985" type="audio/x-m4a" />
+      <guid isPermaLink="false">claude-updated-cap14</guid>
+      <pubDate>Wed, 16 Dec 2026 12:14:00 +0000</pubDate>
+      <itunes:duration>00:05:59</itunes:duration>
+      <itunes:episode>14</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>15 · Especial 7 de 7: una sesión que dirige a las demás</title>
+      <description>Edición del 16 de diciembre de 2026: 15 · Especial 7 de 7: una sesión que dirige a las demás.</description>
+      <enclosure url="https://alex-71.github.io/podcast-feed-63bb19/claude-updated/cap15.m4a" length="6869068" type="audio/x-m4a" />
+      <guid isPermaLink="false">claude-updated-cap15</guid>
+      <pubDate>Wed, 16 Dec 2026 12:15:00 +0000</pubDate>
+      <itunes:duration>00:05:33</itunes:duration>
+      <itunes:episode>15</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
