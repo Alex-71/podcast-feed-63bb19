@@ -10,18 +10,7 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://alex-71.github.io/podcast-feed-63bb19/portada.png" />
     <itunes:category text="Technology" />
-    <lastBuildDate>Wed, 23 Dec 2026 10:00:00 +0000</lastBuildDate>
-    <item>
-      <title>20261124 · Boletín diario: martes 24 de noviembre</title>
-      <description>Boletín: martes 24 de noviembre.</description>
-      <enclosure url="https://alex-71.github.io/podcast-feed-63bb19/d20261124.m4a" length="5121547" type="audio/x-m4a" />
-      <guid isPermaLink="false">boletin-diario-d20261124</guid>
-      <pubDate>Tue, 24 Nov 2026 10:00:00 +0000</pubDate>
-      <itunes:duration>00:04:07</itunes:duration>
-      <itunes:episode>20261124</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
+    <lastBuildDate>Thu, 24 Dec 2026 10:00:00 +0000</lastBuildDate>
     <item>
       <title>20261125 · Boletín diario: miércoles 25 de noviembre</title>
       <description>Boletín: miércoles 25 de noviembre.</description>
@@ -338,6 +327,17 @@
       <pubDate>Wed, 23 Dec 2026 10:00:00 +0000</pubDate>
       <itunes:duration>00:04:46</itunes:duration>
       <itunes:episode>20261223</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>20261224 · Boletín diario: jueves 24 de diciembre</title>
+      <description>Boletín: jueves 24 de diciembre.</description>
+      <enclosure url="https://alex-71.github.io/podcast-feed-63bb19/d20261224.m4a" length="5992798" type="audio/x-m4a" />
+      <guid isPermaLink="false">boletin-diario-d20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 10:00:00 +0000</pubDate>
+      <itunes:duration>00:04:51</itunes:duration>
+      <itunes:episode>20261224</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
