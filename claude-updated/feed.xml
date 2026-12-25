@@ -253,5 +253,16 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>23 · Claude Updated: conversar por voz y respuestas a mitad de tarea</title>
+      <description>Edición del 20 de diciembre de 2026: conversar por voz y respuestas a mitad de tarea.</description>
+      <enclosure url="https://alex-71.github.io/podcast-feed-63bb19/claude-updated/cap23.m4a" length="6952198" type="audio/x-m4a" />
+      <guid isPermaLink="false">claude-updated-cap23</guid>
+      <pubDate>Sun, 20 Dec 2026 12:23:00 +0000</pubDate>
+      <itunes:duration>00:05:37</itunes:duration>
+      <itunes:episode>23</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
